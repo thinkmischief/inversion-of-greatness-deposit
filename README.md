@@ -1,6 +1,6 @@
 # The Inversion of Greatness: archival deposit
 
-Archival deposit for *The Inversion of Greatness: From the Nature of Necessity to Maximum Possibility*, by Procyon. Pre-release v0.2.9. The book is read in full at https://inversionofgreatness.org; this deposit holds the four files for this version.
+Archival deposit for *The Inversion of Greatness: From the Nature of Necessity to Maximum Possibility*, by Procyon. Pre-release v0.3.0. The book is read in full at https://inversionofgreatness.org; this deposit holds the four files for this version.
 
 ## Files
 
