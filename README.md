@@ -1,15 +1,15 @@
 # The Inversion of Greatness: archival deposit
 
-Archival deposit for *The Inversion of Greatness: From the Nature of Necessity to Maximum Possibility*, by Procyon. Pre-release v0.3.3. The book is read in full at https://inversionofgreatness.org; this deposit holds the four files for this version.
+Archival deposit for *The Inversion of Greatness: From the Nature of Necessity to Maximum Possibility*, by Procyon. Pre-release v0.3.4. The book is read in full at https://inversionofgreatness.org; this deposit holds the four files for this version.
 
 ## Files
 
 - `the-inversion-of-greatness.epub`: the book as an EPUB, with notes and the bibliography.
 - `the-inversion-of-greatness.pdf`: the book as a PDF.
 - `the-inversion-of-greatness-llms.txt`: the full text as plain text, for reading by software.
-- `the-inversion-of-greatness-lean.zip`: the Lean 4 project that checks the proof from its stated premises (sources, `PREMISES.md`, `OUTSIDE-MAP.md` and setup files; the Mathlib cache is not included). It includes the onset theorem, the joined capstone, and the capacity route to necessary change, with conditional alternatives identified in the premise ledger. The archive comes from source commit `11ee8cdfcfc169b5b63ea8cb4b6e6b8bb503959b` and pins Lean 4.8.0.
+- `the-inversion-of-greatness-lean.zip`: the Lean 4 project that checks the proof from its stated premises (sources, `PREMISES.md`, `OUTSIDE-MAP.md` and setup files; the Mathlib cache is not included). It includes the onset theorem, the joined capstone, and the capacity route to necessary change, with conditional alternatives identified in the premise ledger. The archive comes from source commit `ce282e2800071bf56dfdd0bcda30f35653019841` and pins Lean 4.8.0.
 
-The Lean project is also a public repository, https://github.com/thinkmischief/inversion-of-greatness-lean, tagged `v0.3.3` for this release, with a build check on every push.
+The Lean project is also a public repository, https://github.com/thinkmischief/inversion-of-greatness-lean, tagged `v0.3.4` for this release, with a build check on every push.
 
 The EPUB, PDF and plain text carry the release version. The Lean ZIP carries its source and toolchain pins. `.zenodo.json` records the release version and publication date.
 
